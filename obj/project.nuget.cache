@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "LVufgYK1Glc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\monster\\source\\repos\\NetCoreAI\\NetCoreAI_Preoject_03_RapidApi\\NetCoreAI_Project_03_RapidApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\monster\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
